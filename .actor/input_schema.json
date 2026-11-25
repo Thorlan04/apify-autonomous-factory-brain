@@ -1,0 +1,17 @@
+{
+  "title": "Input Schema for Greenhouse ATS Public Jobs & Department Extractor",
+  "type": "object",
+  "schemaVersion": 1,
+  "properties": {
+    "boardToken": {
+      "title": "Boardtoken",
+      "type": "string",
+      "description": "Paramètre d'entrée : boardToken",
+      "default": "github",
+      "prefill": "github"
+    }
+  },
+  "required": [
+    "boardToken"
+  ]
+}

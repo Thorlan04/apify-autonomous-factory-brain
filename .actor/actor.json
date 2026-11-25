@@ -1,0 +1,19 @@
+{
+  "actorSpecification": 1,
+  "name": "greenhouse-jobs-public-api-scraper",
+  "title": "Greenhouse ATS Public Jobs & Department Extractor",
+  "description": "Extrait tous les postes ouverts, départements, salaires et descriptions via l'API publique de boards.greenhouse.io sans proxy.",
+  "version": "0.1",
+  "dockerfile": "./Dockerfile",
+  "restartOnError": false,
+  "input": "./input_schema.json",
+  "output": "./output_schema.json",
+  "storages": {
+    "dataset": "./dataset_schema.json"
+  },
+  "meta": {
+    "categories": [
+      "RECRUITMENT_ATS"
+    ]
+  }
+}
