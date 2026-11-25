@@ -7,8 +7,8 @@
     "max_monthly_spend_target_usd": 0.8,
     "max_weekly_creations": 1,
     "max_weekly_maintenances": 1,
-    "last_cycle_timestamp": "2026-11-18T12:16:35.841024+00:00",
-    "total_actors_deployed": 4
+    "last_cycle_timestamp": "2026-11-25T12:15:36.315101+00:00",
+    "total_actors_deployed": 5
   },
   "deployed_actors": [
     {
@@ -39,6 +39,14 @@
       "slug": "email-security-spf-dkim-dmarc-checker",
       "apify_act_id": "RP8OXlb88STAydFrx",
       "git_branch": "actor/email-security-spf-dkim-dmarc-checker",
+      "status": "active",
+      "health": "healthy",
+      "last_maintenance_at": null
+    },
+    {
+      "slug": "greenhouse-jobs-public-api-scraper",
+      "apify_act_id": "qPxE7QY8zcF01cdD3",
+      "git_branch": "actor/greenhouse-jobs-public-api-scraper",
       "status": "active",
       "health": "healthy",
       "last_maintenance_at": null
@@ -123,7 +131,8 @@
         "boardToken": "github"
       },
       "pricing_suggestion_usd": 25.0,
-      "status": "pending"
+      "status": "deployed",
+      "deployed_at": "now"
     },
     {
       "id": "idea-06",
