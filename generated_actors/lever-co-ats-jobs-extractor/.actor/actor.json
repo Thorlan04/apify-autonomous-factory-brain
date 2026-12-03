@@ -1,0 +1,19 @@
+{
+  "actorSpecification": 1,
+  "name": "lever-co-ats-jobs-extractor",
+  "title": "Lever ATS Public Careers & Team Postings Extractor",
+  "description": "Interroge l'endpoint public API de jobs.lever.co pour récupérer les annonces de recrutement structurées.",
+  "version": "0.1",
+  "dockerfile": "./Dockerfile",
+  "restartOnError": false,
+  "input": "./input_schema.json",
+  "output": "./output_schema.json",
+  "storages": {
+    "dataset": "./dataset_schema.json"
+  },
+  "meta": {
+    "categories": [
+      "RECRUITMENT_ATS"
+    ]
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "title": "Input Schema for Lever ATS Public Careers & Team Postings Extractor",
+  "type": "object",
+  "schemaVersion": 1,
+  "properties": {
+    "companySlug": {
+      "title": "Companyslug",
+      "type": "string",
+      "description": "Paramètre d'entrée : companySlug",
+      "default": "netflix",
+      "prefill": "netflix"
+    }
+  },
+  "required": [
+    "companySlug"
+  ]
+}
