@@ -1,0 +1,19 @@
+{
+  "actorSpecification": 1,
+  "name": "ssl-tls-certificate-expiry-cipher-monitor",
+  "title": "SSL TLS Certificate Expiry & TLS Cipher Strength Monitor",
+  "description": "Audit la validité, la date d'expiration exacte, l'autorité de certification (CA) et les algorithmes de chiffrement TLS d'un serveur.",
+  "version": "0.1",
+  "dockerfile": "./Dockerfile",
+  "restartOnError": false,
+  "input": "./input_schema.json",
+  "output": "./output_schema.json",
+  "storages": {
+    "dataset": "./dataset_schema.json"
+  },
+  "meta": {
+    "categories": [
+      "INFRASTRUCTURE_SECURITY"
+    ]
+  }
+}

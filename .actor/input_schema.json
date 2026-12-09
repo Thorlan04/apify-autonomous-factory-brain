@@ -1,0 +1,25 @@
+{
+  "title": "Input Schema for SSL TLS Certificate Expiry & TLS Cipher Strength Monitor",
+  "type": "object",
+  "schemaVersion": 1,
+  "properties": {
+    "hostname": {
+      "title": "Hostname",
+      "type": "string",
+      "description": "Paramètre d'entrée : hostname",
+      "default": "github.com",
+      "prefill": "github.com"
+    },
+    "port": {
+      "title": "Port",
+      "type": "integer",
+      "description": "Paramètre d'entrée : port",
+      "default": 443,
+      "prefill": 443
+    }
+  },
+  "required": [
+    "hostname",
+    "port"
+  ]
+}
