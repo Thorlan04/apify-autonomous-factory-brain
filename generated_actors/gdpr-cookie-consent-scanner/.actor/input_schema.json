@@ -1,0 +1,17 @@
+{
+  "title": "Input Schema for GDPR Cookie & Tracker Compliance Scanner",
+  "type": "object",
+  "schemaVersion": 1,
+  "properties": {
+    "url": {
+      "title": "Url",
+      "type": "string",
+      "description": "Paramètre d'entrée : url",
+      "default": "https://wikipedia.org",
+      "prefill": "https://wikipedia.org"
+    }
+  },
+  "required": [
+    "url"
+  ]
+}

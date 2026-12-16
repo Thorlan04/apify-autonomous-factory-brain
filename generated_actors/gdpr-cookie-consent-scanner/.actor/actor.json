@@ -1,0 +1,19 @@
+{
+  "actorSpecification": 1,
+  "name": "gdpr-cookie-consent-scanner",
+  "title": "GDPR Cookie & Tracker Compliance Scanner",
+  "description": "Détecte si un site dépose des cookies tiers ou des balises de tracking (GA4, Meta Pixel) avant le consentement explicite de l'utilisateur.",
+  "version": "0.1",
+  "dockerfile": "./Dockerfile",
+  "restartOnError": false,
+  "input": "./input_schema.json",
+  "output": "./output_schema.json",
+  "storages": {
+    "dataset": "./dataset_schema.json"
+  },
+  "meta": {
+    "categories": [
+      "EUROPEAN_COMPLIANCE"
+    ]
+  }
+}
