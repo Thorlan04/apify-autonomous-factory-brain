@@ -7,8 +7,8 @@
     "max_monthly_spend_target_usd": 0.8,
     "max_weekly_creations": 1,
     "max_weekly_maintenances": 1,
-    "last_cycle_timestamp": "2026-12-09T16:03:13.498865+00:00",
-    "total_actors_deployed": 7
+    "last_cycle_timestamp": "2026-12-16T14:01:04.129387+00:00",
+    "total_actors_deployed": 8
   },
   "deployed_actors": [
     {
@@ -63,6 +63,14 @@
       "slug": "ssl-tls-certificate-expiry-cipher-monitor",
       "apify_act_id": "LMCyzKjTmy5WZ4YB3",
       "git_branch": "actor/ssl-tls-certificate-expiry-cipher-monitor",
+      "status": "active",
+      "health": "healthy",
+      "last_maintenance_at": null
+    },
+    {
+      "slug": "gdpr-cookie-consent-scanner",
+      "apify_act_id": "B9ynAlVT5NPeNDpCb",
+      "git_branch": "actor/gdpr-cookie-consent-scanner",
       "status": "active",
       "health": "healthy",
       "last_maintenance_at": null
@@ -193,7 +201,8 @@
         "url": "https://wikipedia.org"
       },
       "pricing_suggestion_usd": 35.0,
-      "status": "pending"
+      "status": "deployed",
+      "deployed_at": "now"
     },
     {
       "id": "idea-09",
