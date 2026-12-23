@@ -1,0 +1,19 @@
+{
+  "actorSpecification": 1,
+  "name": "sitemap-xml-deep-health-auditor",
+  "title": "Sitemap XML Deep Health & Canonical Status Checker",
+  "description": "Analyse récursivement les sitemaps et sitemap-index d'un domaine pour vérifier les codes HTTP, redirections, balises canoniques et dates de màj.",
+  "version": "0.1",
+  "dockerfile": "./Dockerfile",
+  "restartOnError": false,
+  "input": "./input_schema.json",
+  "output": "./output_schema.json",
+  "storages": {
+    "dataset": "./dataset_schema.json"
+  },
+  "meta": {
+    "categories": [
+      "SEO_TECH"
+    ]
+  }
+}

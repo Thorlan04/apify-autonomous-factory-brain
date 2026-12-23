@@ -1,0 +1,25 @@
+{
+  "title": "Input Schema for Sitemap XML Deep Health & Canonical Status Checker",
+  "type": "object",
+  "schemaVersion": 1,
+  "properties": {
+    "sitemapUrl": {
+      "title": "Sitemapurl",
+      "type": "string",
+      "description": "Paramètre d'entrée : sitemapUrl",
+      "default": "https://www.python.org/sitemap.xml",
+      "prefill": "https://www.python.org/sitemap.xml"
+    },
+    "maxUrlsToCheck": {
+      "title": "Maxurlstocheck",
+      "type": "integer",
+      "description": "Paramètre d'entrée : maxUrlsToCheck",
+      "default": 50,
+      "prefill": 50
+    }
+  },
+  "required": [
+    "sitemapUrl",
+    "maxUrlsToCheck"
+  ]
+}
