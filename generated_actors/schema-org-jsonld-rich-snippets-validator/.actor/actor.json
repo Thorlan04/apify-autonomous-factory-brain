@@ -1,0 +1,19 @@
+{
+  "actorSpecification": 1,
+  "name": "schema-org-jsonld-rich-snippets-validator",
+  "title": "Schema.org JSON-LD & Microdata Semantic Extractor",
+  "description": "Extrait et valide toutes les données structurées JSON-LD (Product, Organization, Event, FAQPage, Article) pour les intégrations IA.",
+  "version": "0.1",
+  "dockerfile": "./Dockerfile",
+  "restartOnError": false,
+  "input": "./input_schema.json",
+  "output": "./output_schema.json",
+  "storages": {
+    "dataset": "./dataset_schema.json"
+  },
+  "meta": {
+    "categories": [
+      "SEO_TECH"
+    ]
+  }
+}

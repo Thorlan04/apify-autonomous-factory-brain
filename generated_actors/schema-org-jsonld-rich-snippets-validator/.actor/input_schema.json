@@ -1,0 +1,17 @@
+{
+  "title": "Input Schema for Schema.org JSON-LD & Microdata Semantic Extractor",
+  "type": "object",
+  "schemaVersion": 1,
+  "properties": {
+    "pageUrl": {
+      "title": "Pageurl",
+      "type": "string",
+      "description": "Paramètre d'entrée : pageUrl",
+      "default": "https://stripe.com",
+      "prefill": "https://stripe.com"
+    }
+  },
+  "required": [
+    "pageUrl"
+  ]
+}
