@@ -7,8 +7,8 @@
     "max_monthly_spend_target_usd": 0.8,
     "max_weekly_creations": 1,
     "max_weekly_maintenances": 1,
-    "last_cycle_timestamp": "2026-12-23T09:39:27.599171+00:00",
-    "total_actors_deployed": 9
+    "last_cycle_timestamp": "2026-12-30T10:24:26.590388+00:00",
+    "total_actors_deployed": 10
   },
   "deployed_actors": [
     {
@@ -79,6 +79,14 @@
       "slug": "sitemap-xml-deep-health-auditor",
       "apify_act_id": "faKcbpXJg1ltaF17t",
       "git_branch": "actor/sitemap-xml-deep-health-auditor",
+      "status": "active",
+      "health": "healthy",
+      "last_maintenance_at": null
+    },
+    {
+      "slug": "schema-org-jsonld-rich-snippets-validator",
+      "apify_act_id": "Zl6zUNrXd9zbbj9Ue",
+      "git_branch": "actor/schema-org-jsonld-rich-snippets-validator",
       "status": "active",
       "health": "healthy",
       "last_maintenance_at": null
@@ -240,7 +248,8 @@
         "pageUrl": "https://stripe.com"
       },
       "pricing_suggestion_usd": 20.0,
-      "status": "pending"
+      "status": "deployed",
+      "deployed_at": "now"
     },
     {
       "id": "idea-11",
